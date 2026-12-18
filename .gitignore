@@ -1,0 +1,5 @@
+backend/mindease.db
+backend/.env
+node_modules/
+pycache__/
+venv/
